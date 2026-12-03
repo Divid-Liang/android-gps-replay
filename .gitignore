@@ -1,0 +1,42 @@
+# Allowlist approach: ignore everything at the top level, then re-include
+# only source code, docs and static route inputs. This keeps credentials,
+# emulator data, APKs, screenshots, logs and runtime state out of Git.
+/*
+
+# --- project source & docs ---
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/*.md
+!/*.py
+!/*.cmd
+!/*.cjs
+!/GNSS-APACHE-LICENSE.txt
+!/GNSS-NOTICE.txt
+
+# --- static route / sample inputs ---
+!/example.csv
+!/campus-route.json
+!/campus-route-preview.svg
+!/campus-track.csv
+!/campus-track-continuation.csv
+
+# --- small source subfolder ---
+!/unicode-input/
+
+# --- always excluded, anywhere (secrets & junk) ---
+.private/
+**/.private/
+login.lock
+**/login.lock
+*-private.png
+*.bin
+*.apk
+*.dex
+*.class
+*.zip
+*.part
+*.log
+*.lock
+__pycache__/
+*.pyc

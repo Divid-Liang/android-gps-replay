@@ -1,0 +1,326 @@
+{
+  "source_url": "https://api.openstreetmap.org/api/0.6/map?bbox=115.26%2C22.795%2C115.295%2C22.83",
+  "reference_url": "https://surl.amap.com/1JFy0dMS1B5Ok",
+  "coordinate_system": "WGS84",
+  "requested_distance_m": 6000.0,
+  "generated_distance_m": 6020.0,
+  "pace_seconds_per_km": 320.0,
+  "source": {
+    "provider": "OpenStreetMap community contributors",
+    "license": "OpenStreetMap contributors, ODbL",
+    "copyright_url": "https://www.openstreetmap.org/copyright",
+    "local_cache": "setup-cache\\campus-osm-data.json",
+    "sha256": "03442d65e231b0ca5755eaaf843e0e028e4a2cc0f9c5af66a23ec7adc1b9acd3",
+    "field_surveyed": false,
+    "limitation": "Community map geometry, not field-surveyed or an official campus course; map accuracy is unverified."
+  },
+  "campus": {
+    "way_id": 949987852,
+    "url": "https://www.openstreetmap.org/way/949987852",
+    "name": "华南师范大学(汕尾校区)",
+    "boundary_nodes_including_closure": [
+      {
+        "id": 8794616127,
+        "latitude": 22.8105218,
+        "longitude": 115.276829
+      },
+      {
+        "id": 8794616128,
+        "latitude": 22.810749,
+        "longitude": 115.2770267
+      },
+      {
+        "id": 8794616129,
+        "latitude": 22.8115066,
+        "longitude": 115.2767874
+      },
+      {
+        "id": 8794616130,
+        "latitude": 22.812275,
+        "longitude": 115.2766789
+      },
+      {
+        "id": 8794616131,
+        "latitude": 22.8132416,
+        "longitude": 115.2765741
+      },
+      {
+        "id": 8794616132,
+        "latitude": 22.8143255,
+        "longitude": 115.2766009
+      },
+      {
+        "id": 8794616133,
+        "latitude": 22.8154614,
+        "longitude": 115.2768228
+      },
+      {
+        "id": 8794616134,
+        "latitude": 22.8171794,
+        "longitude": 115.2772476
+      },
+      {
+        "id": 8794616135,
+        "latitude": 22.8189696,
+        "longitude": 115.2739296
+      },
+      {
+        "id": 8794616136,
+        "latitude": 22.8189022,
+        "longitude": 115.2732514
+      },
+      {
+        "id": 8794616137,
+        "latitude": 22.8189855,
+        "longitude": 115.272008
+      },
+      {
+        "id": 8794616138,
+        "latitude": 22.8190433,
+        "longitude": 115.2703221
+      },
+      {
+        "id": 8794616139,
+        "latitude": 22.8105807,
+        "longitude": 115.2702056
+      },
+      {
+        "id": 8794616140,
+        "latitude": 22.8105311,
+        "longitude": 115.2703547
+      },
+      {
+        "id": 8794616141,
+        "latitude": 22.8104832,
+        "longitude": 115.2741445
+      },
+      {
+        "id": 8794616127,
+        "latitude": 22.8105218,
+        "longitude": 115.276829
+      }
+    ]
+  },
+  "loop": {
+    "way_id": 1412416866,
+    "url": "https://www.openstreetmap.org/way/1412416866",
+    "original_node_references": 26,
+    "unique_cycle_node_count": 24,
+    "closed_node_ids": [
+      12979320829,
+      12979320806,
+      12979320807,
+      12979320808,
+      12979320809,
+      12979320810,
+      12979320811,
+      12979320812,
+      12979320813,
+      12979320814,
+      12979320815,
+      12979320816,
+      12979320817,
+      12979320818,
+      12979320819,
+      12979320820,
+      12979320821,
+      12979320822,
+      12979320823,
+      12979320824,
+      12979320825,
+      12979320826,
+      12979320827,
+      12979320828,
+      12979320829
+    ],
+    "closed_nodes": [
+      {
+        "id": 12979320829,
+        "latitude": 22.8124111,
+        "longitude": 115.2752762
+      },
+      {
+        "id": 12979320806,
+        "latitude": 22.8116282,
+        "longitude": 115.2752733
+      },
+      {
+        "id": 12979320807,
+        "latitude": 22.8115186,
+        "longitude": 115.2752931
+      },
+      {
+        "id": 12979320808,
+        "latitude": 22.8114037,
+        "longitude": 115.2753583
+      },
+      {
+        "id": 12979320809,
+        "latitude": 22.8113202,
+        "longitude": 115.2754659
+      },
+      {
+        "id": 12979320810,
+        "latitude": 22.8112811,
+        "longitude": 115.2755876
+      },
+      {
+        "id": 12979320811,
+        "latitude": 22.8112628,
+        "longitude": 115.2757178
+      },
+      {
+        "id": 12979320812,
+        "latitude": 22.8113019,
+        "longitude": 115.2758509
+      },
+      {
+        "id": 12979320813,
+        "latitude": 22.8113437,
+        "longitude": 115.2759359
+      },
+      {
+        "id": 12979320814,
+        "latitude": 22.8114142,
+        "longitude": 115.2760066
+      },
+      {
+        "id": 12979320815,
+        "latitude": 22.8114977,
+        "longitude": 115.2760718
+      },
+      {
+        "id": 12979320816,
+        "latitude": 22.8115812,
+        "longitude": 115.2761086
+      },
+      {
+        "id": 12979320817,
+        "latitude": 22.8116543,
+        "longitude": 115.2761086
+      },
+      {
+        "id": 12979320818,
+        "latitude": 22.8124294,
+        "longitude": 115.2761086
+      },
+      {
+        "id": 12979320819,
+        "latitude": 22.8125599,
+        "longitude": 115.2760661
+      },
+      {
+        "id": 12979320820,
+        "latitude": 22.8126617,
+        "longitude": 115.2760038
+      },
+      {
+        "id": 12979320821,
+        "latitude": 22.8127165,
+        "longitude": 115.2759104
+      },
+      {
+        "id": 12979320822,
+        "latitude": 22.812753,
+        "longitude": 115.2757943
+      },
+      {
+        "id": 12979320823,
+        "latitude": 22.8127609,
+        "longitude": 115.2757094
+      },
+      {
+        "id": 12979320824,
+        "latitude": 22.8127556,
+        "longitude": 115.2755989
+      },
+      {
+        "id": 12979320825,
+        "latitude": 22.8127217,
+        "longitude": 115.2755083
+      },
+      {
+        "id": 12979320826,
+        "latitude": 22.812646,
+        "longitude": 115.2754007
+      },
+      {
+        "id": 12979320827,
+        "latitude": 22.8125886,
+        "longitude": 115.2753554
+      },
+      {
+        "id": 12979320828,
+        "latitude": 22.8125155,
+        "longitude": 115.2753101
+      },
+      {
+        "id": 12979320829,
+        "latitude": 22.8124111,
+        "longitude": 115.2752762
+      }
+    ],
+    "excluded_branch_nodes": [
+      {
+        "id": 12979320805,
+        "latitude": 22.8126773,
+        "longitude": 115.2752818
+      }
+    ],
+    "extraction": "Undirected graph leaf pruning; connected remainder must have degree two at every node; traversal preserves the source way direction.",
+    "length_m": 431.0238169433131,
+    "length_method": "Sum of spherical haversine distances along original OSM node pairs",
+    "earth_radius_m": 6371008.8
+  },
+  "route": {
+    "file": "campus-track.csv",
+    "requested_distance_m": 6000.0,
+    "generated_distance_m": 6020.0,
+    "modeled_polyline_distance_m": 6020.0,
+    "duration_seconds": 1926.4,
+    "pace_seconds_per_km": 320.0,
+    "speed_m_per_second": 3.125,
+    "sample_interval_seconds": 1.0,
+    "final_interval_seconds": 0.40000000000009095,
+    "sample_count": 1928,
+    "complete_laps": 13,
+    "final_partial_lap_m": 416.69037973692997,
+    "interpolation": "Uniform traveled distance on the unchanged OSM loop, using great-circle interpolation within each source edge; no added offsets or jitter.",
+    "start": {
+      "elapsed_seconds": 0.0,
+      "latitude": 22.8124111,
+      "longitude": 115.2752762
+    },
+    "end": {
+      "elapsed_seconds": 1926.4,
+      "latitude": 22.8125328033,
+      "longitude": 115.2753208228
+    },
+    "altitude_m": 0,
+    "altitude_source": "Placeholder, not a measured elevation"
+  },
+  "validation": {
+    "unique_simple_cycle": true,
+    "campus_boundary_is_simple_closed_polygon": true,
+    "all_cycle_vertices_inside_campus": true,
+    "cycle_edges_do_not_intersect_campus_boundary": true,
+    "all_cycle_samples_at_most_1m_apart_inside_campus": true,
+    "all_csv_samples_inside_campus": true,
+    "approximate_minimum_campus_boundary_clearance_m": 56.485452120831035,
+    "boundary_check_projection": "Local equirectangular projection centered on the OSM campus polygon",
+    "first_time_is_zero": true,
+    "strictly_increasing_time": true,
+    "duration_error_seconds": 0.0,
+    "csv_adjacent_haversine_distance_m": 6012.953025859279,
+    "csv_sampling_shortfall_m": 7.0469741407214315,
+    "csv_sampling_error_limit_m": 20.0,
+    "csv_adjacent_distance_exceeds_requested": true,
+    "csv_sampling_relative_shortfall": 0.0011705937110832942,
+    "sampling_error_explanation": "Between 1-second samples, a straight haversine chord can cut across an intervening source vertex; the modeled distance along the OSM polyline is 6020 m.",
+    "csv_adjacent_speed_range_m_per_second": [
+      3.031583863836537,
+      3.12501202259424
+    ],
+    "csv_coordinate_decimal_places": 10
+  }
+}

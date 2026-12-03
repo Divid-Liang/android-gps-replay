@@ -1,0 +1,5 @@
+This local diagnostic package includes a copy of the Android Open Source Project ranchu GNSS service, extracted from the user-owned Android API35 test image.
+Source: https://android.googlesource.com/device/generic/goldfish/+/refs/heads/android15-release/gnss/
+The diagnostic copy changes one valid-GGA satellite flag constant from 8 to 12 at file offset 0xD10F. The original is retained for restoration.
+Original and diagnostic SHA-256 values are in setup-cache/gnss-validfix-test-manifest.json.
+The Android Open Source Project source is licensed under Apache License 2.0; see GNSS-APACHE-LICENSE.txt.

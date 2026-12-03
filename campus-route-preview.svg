@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900">
+<rect width="1280" height="900" fill="#f5f7f8"/>
+<style>text{font-family:"Microsoft YaHei UI","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#17252f}.muted{fill:#536775}.label{font-size:15px}</style>
+<text x="42" y="50" font-size="27" font-weight="700">华南师范大学（汕尾校区）｜跑道路线预览</text>
+<text x="42" y="80" font-size="16" class="muted">WGS84 · 目标 6000 米 / 生成 6020 米 · 配速 5:20 / 公里 · 1926.4 秒 · 每 1 秒采样</text>
+<rect x="30" y="105" width="720" height="660" rx="16" fill="white" stroke="#dbe3e7"/>
+<rect x="770" y="105" width="480" height="510" rx="16" fill="white" stroke="#dbe3e7"/>
+<text x="55" y="141" font-size="18" font-weight="700">校区边界与跑道位置</text>
+<text x="795" y="141" font-size="18" font-weight="700">跑道放大：按原始节点方向绕圈</text>
+<path d="M562.05,682.68 L573.01,669.01 L559.74,623.43 L553.72,577.20 L547.91,519.05 L549.40,453.84 L561.70,385.50 L585.26,282.14 L401.26,174.43 L363.65,178.49 L294.69,173.48 L201.20,170.00 L194.74,679.13 L203.01,682.12 L413.18,685.00 L562.05,682.68 Z" fill="#e9f3e9" stroke="#5c8060" stroke-width="2"/>
+<path d="M475.93,569.01 L475.77,616.11 L476.87,622.71 L480.49,629.62 L486.45,634.64 L493.20,637.00 L500.42,638.10 L507.81,635.74 L512.52,633.23 L516.44,628.99 L520.06,623.96 L522.10,618.94 L522.10,614.54 L522.10,567.91 L519.74,560.06 L516.28,553.94 L511.11,550.64 L504.67,548.44 L499.96,547.97 L493.83,548.29 L488.81,550.33 L482.84,554.88 L480.33,558.33 L477.81,562.73 L475.93,569.01 Z" fill="#fff1ef" stroke="#d65042" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="475.93" cy="569.01" r="5" fill="#167a5a" stroke="white" stroke-width="2"/>
+<circle cx="478.41" cy="561.69" r="5" fill="#9e3574" stroke="white" stroke-width="2"/>
+<path d="M705,216 L705,188 M700,196 L705,188 L710,196" stroke="#536775" fill="none" stroke-width="2"/>
+<text x="699" y="180" font-size="13">N</text>
+<path d="M64,703 V708 H118.11 V703" stroke="#536775" fill="none" stroke-width="2"/>
+<text x="64" y="728" font-size="13" class="muted">100 米</text>
+<path d="M916.91,257.89 L916.27,443.41 L920.60,469.38 L934.84,496.61 L958.34,516.40 L984.93,525.66 L1013.36,530.00 L1042.44,520.73 L1061.00,510.83 L1076.45,494.12 L1090.69,474.34 L1098.73,454.55 L1098.73,437.23 L1098.73,253.55 L1089.44,222.63 L1075.84,198.51 L1055.43,185.52 L1030.07,176.87 L1011.53,175.00 L987.39,176.26 L967.60,184.29 L944.10,202.23 L934.21,215.83 L924.31,233.15 L916.91,257.89 Z" fill="#fff1ef" stroke="#d65042" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="916.91" cy="257.89" r="5" fill="#167a5a" stroke="white" stroke-width="2"/>
+<text x="926.91" y="245.89" font-size="14" fill="#167a5a">起点</text>
+<circle cx="926.65" cy="229.05" r="5" fill="#9e3574" stroke="white" stroke-width="2"/>
+<text x="936.65" y="252.05" font-size="14" fill="#9e3574">终点</text>
+<path d="M1195,221 L1195,193 M1190,201 L1195,193 L1200,201" stroke="#536775" fill="none" stroke-width="2"/>
+<text x="1189" y="185" font-size="13">N</text>
+<path d="M809,548 V553 H915.55 V548" stroke="#536775" fill="none" stroke-width="2"/>
+<text x="809" y="573" font-size="13" class="muted">50 米</text>
+<rect x="770" y="633" width="480" height="132" rx="16" fill="#edf2f5"/>
+<text x="795" y="665" font-size="16">OSM 闭环长度：431.02 米（非实测认证圈长）</text>
+<text x="795" y="696" font-size="16">路线组成：13 圈 + 416.69 米</text>
+<text x="795" y="727" font-size="15" class="muted">首段支线已排除；起点与终点均位于源跑道上。</text>
+<text x="42" y="803" font-size="16" font-weight="700">数据说明：OpenStreetMap 社区地图；未现场测绘，不代表校方正式路线。</text>
+<text x="42" y="832" font-size="14" class="muted">本图只展示地图路线与采样方案；坐标、校区边界和圈长取决于源地图精度。</text>
+<a href="https://www.openstreetmap.org/copyright"><text x="42" y="861" font-size="14" fill="#246c91">© OpenStreetMap contributors · ODbL</text></a>
+<a href="https://www.openstreetmap.org/way/1412416866"><text x="625" y="861" font-size="14" fill="#246c91">跑道 way/1412416866</text></a>
+<a href="https://www.openstreetmap.org/way/949987852"><text x="930" y="861" font-size="14" fill="#246c91">校区 way/949987852</text></a>
+</svg>
